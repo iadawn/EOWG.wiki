@@ -1,6 +1,6 @@
 * W3x
-  * Complete review
-  * Put Introduction to HTML5 into HTML format
+  * Complete review for HTML5 Introduction
+  * Put HTML5 Part 1 and 2 into HTML format
 
 * Showcase videos
   * Complete audio descriptions
@@ -12,8 +12,9 @@
   * Check accessibility of `<video>`
   * Check which video formats are required
   * Put sample video showing how it works in terms of code, styling, etc
-  * Copyright for video hosting services; youtube, video, QQ, ?
+  * Copyright for video hosting services; YouTube, Vimeo, QQ, ?
   * Acknowledgements page
+  * Fetch all props and add into zip file, and add to repository
 
 
 
