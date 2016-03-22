@@ -10,10 +10,11 @@
     * [ ] Script 8
     * [ ] Script 9
     * [ ] Script 10
-  * [ ] Check accessibility of `<video>`
-  * [ ] Check which video formats are required
-  * [ ] Put sample video showing how it works in terms of code, styling, etc
-  * [ ] Copyright for video hosting services; YouTube, Vimeo, QQ, ?
+  * [x] Check accessibility of `<video>`
+  * [x] Check which video formats are required
+      * Looks like [MP4/H.264](http://caniuse.com/#feat=mpeg4) with [MP3](http://caniuse.com/#feat=mp3) audio is the most widely supported.
+  * [x] Put sample video showing how it works in terms of code, styling, etc
+      * [Sample page](http://w3c.github.io/wai-showcase-examples/Overview.html) provided  * [ ] Copyright for video hosting services; YouTube, Vimeo, QQ, ?
   * [x] Acknowledgements page
     * [First draft is available](http://w3c.github.io/wai-showcase-examples/acknowledgements.html)
   * [x] Fetch all props and add into zip file, and add to repository
