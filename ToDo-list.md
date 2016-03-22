@@ -14,7 +14,8 @@
   * [ ] Check which video formats are required
   * [ ] Put sample video showing how it works in terms of code, styling, etc
   * [ ] Copyright for video hosting services; YouTube, Vimeo, QQ, ?
-  * [ ] Acknowledgements page
+  * [x] Acknowledgements page
+    * [First draft is available](http://w3c.github.io/wai-showcase-examples/acknowledgements.html)
   * [x] Fetch all props and add into zip file, and add to repository
     * Uploaded to [Showcase repository props.zip](http://w3c.github.io/wai-showcase-examples/props.zip)
 
