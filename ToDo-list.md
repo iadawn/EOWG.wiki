@@ -15,7 +15,8 @@
   * [ ] Put sample video showing how it works in terms of code, styling, etc
   * [ ] Copyright for video hosting services; YouTube, Vimeo, QQ, ?
   * [ ] Acknowledgements page
-  * [ ] Fetch all props and add into zip file, and add to repository
+  * [x] Fetch all props and add into zip file, and add to repository
+    * Uploaded to [Showcase repository props.zip](http://w3c.github.io/wai-showcase-examples/props.zip)
 
 
 
