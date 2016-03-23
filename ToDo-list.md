@@ -5,11 +5,14 @@
 
 * Showcase videos
   * [ ] Complete audio descriptions
-    * [ ] Script 6
-    * [ ] Script 7
-    * [ ] Script 8
-    * [ ] Script 9
-    * [ ] Script 10
+    * [x] Script 6
+      * I think this one may benefit from reworking the audio descriptions when the video is available. Not sure how scene 6.3 will play out.
+    * [x] Script 7
+    * [x] Script 8
+      * The description of this doesn't make sense, as scene 8.1 has two people with different toasted options at the start, and at the end?
+    * [x] Script 9
+      * Another one that I think needs the visuals to complete the audio description.
+    * [x] Script 10
   * [x] Check accessibility of `<video>`
   * [x] Check which video formats are required
       * Looks like [MP4/H.264](http://caniuse.com/#feat=mpeg4) with [MP3](http://caniuse.com/#feat=mp3) audio is the most widely supported.
