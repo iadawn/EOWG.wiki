@@ -1,3 +1,7 @@
+* Policy and improving
+  * [ ] Respond to feedback from Shadi
+  * [ ] Submit for public review
+
 * W3x
   * [x] Complete review for HTML5 Introduction
     * Sent to Shadi for comment
