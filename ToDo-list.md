@@ -4,7 +4,7 @@
   * [ ] Put HTML5 Part 1 and 2 into HTML format
 
 * Showcase videos
-  * [ ] Complete audio descriptions
+  * [x] Complete audio descriptions
     * [x] Script 6
       * I think this one may benefit from reworking the audio descriptions when the video is available. Not sure how scene 6.3 will play out.
     * [x] Script 7
