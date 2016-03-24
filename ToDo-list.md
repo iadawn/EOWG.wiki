@@ -1,5 +1,5 @@
 * Policy and improving
-  * [ ] Respond to feedback from Shadi
+  * [x] Respond to feedback from Shadi
   * [ ] Submit for public review
 
 * W3x
