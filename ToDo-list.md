@@ -6,7 +6,7 @@
   * [x] Complete review for HTML5 Introduction
     * Sent to Shadi for comment
     * [x] Incorporate feedback and respond
-  * [ ] Put HTML5 Part 1 and 2 into HTML format
+  * [ ] Progress HTML5 Part 1 and 2?
 
 * Showcase videos
   * [x] Complete audio descriptions
