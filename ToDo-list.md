@@ -35,6 +35,7 @@
   * [x] Fetch all props and add into zip file, and add to repository
     * Uploaded to [Showcase repository props.zip](http://w3c.github.io/wai-showcase-examples/props.zip)
   * [x] Make code complete and responsive
+  * [ ] Install latest version of [ableplayer](https://github.com/ableplayer/ableplayer)
 
 
 
