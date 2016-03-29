@@ -1,6 +1,12 @@
 * Policy and improving
   * [x] Respond to feedback from Shadi
+    * [ ] Add Easy Checks as a link in the Understanding the Basics
   * [ ] Submit for public review
+
+* Planning and Managing Web Accessibility
+  * [ ] Drop note to chairs regarding deployment and [results](https://www.w3.org/2002/09/wbs/35532/EOWG18Mar2016/results)
+
+* [ ] Create people page in past tense
 
 * W3x
   * [x] Complete review for HTML5 Introduction
